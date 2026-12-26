@@ -1,0 +1,11 @@
+{
+  "habits": [
+    {
+      "id": 1,
+      "name": "dance",
+      "category": "health",
+      "created_at": "2026-12-26",
+      "completions": []
+    }
+  ]
+}
